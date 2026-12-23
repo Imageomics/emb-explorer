@@ -1,0 +1,42 @@
+[project]
+site_name = "Image Embedding Explorer"
+site_description = "Documentation and tutorials for Image Embedding Explorer."
+site_url = "https://imageomics.github.io/emb-explorer/"
+repo_url = "https://github.com/Imageomics/emb-explorer"
+repo_name = "Imageomics/emb-explorer"
+edit_uri = "edit/main/docs/"
+extra_css = ["stylesheets/extra.css"]
+nav = [
+  { "Home" = "index.md" },
+  { "Getting Started" = "getting-started.md" },
+  { "Image Embedding Explorer Tutorial" = "tutorials/image-embedding-explorer.md" },
+  { "Interpreting Results" = "interpreting-results.md" },
+  { "Data Format" = "DATA_FORMAT.md" },
+  { "Backend Pipeline" = "BACKEND_PIPELINE.md" },
+]
+
+[project.theme]
+features = ["navigation.sections", "navigation.top"]
+font = false
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
+
+[project.markdown_extensions]
+admonition = {}
+attr_list = {}
+footnotes = {}
+md_in_html = {}
