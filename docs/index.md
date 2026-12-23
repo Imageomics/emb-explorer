@@ -3,127 +3,36 @@ hide:
   - toc
 ---
 
-<section class="intro" markdown>
-
-<div class="intro__copy" markdown>
-
 # Image Embedding Explorer
 
-Explore image embeddings, project them into two dimensions, and compare
-clusters with biological metadata.
+[![DOI: 10.5281/zenodo.18841337](https://zenodo.org/badge/1001126795.svg)](https://doi.org/10.5281/zenodo.18841337)
 
-[Get started](getting-started.md){ .primary-link }
-[View the repository ↗](https://github.com/Imageomics/emb-explorer){ .text-link }
+## About
 
-</div>
+Image Embedding Explorer is an interactive tool for visualizing and clustering
+image embeddings. Embeddings are numerical representations of images produced
+by a model; the explorer helps researchers investigate patterns in those
+representations.
 
-<figure class="intro__figure" markdown>
+## Choose your data
 
-![The explorer displaying clustered image embeddings and record details](images/app_screenshot_cluster.png)
+- **Your images:** Use **Embed & Explore** to generate embeddings from an image
+  folder with a pretrained model.
+- **Precomputed embeddings:** Use **Precalculated Embeddings Explorer** to
+  load Parquet data. The repository includes a sample dataset to try.
 
-<figcaption>01 / Exploring clusters and individual records</figcaption>
+Both apps run on a CPU; GPU acceleration is optional.
 
-</figure>
-</section>
+## Explore and compare
 
-<section class="guide-index" markdown>
+- Project embeddings into two dimensions using PCA, t-SNE, or UMAP.
+- Group similar embeddings with KMeans and compare different cluster counts.
+- Select points to inspect records and, when available, explore metadata and
+  taxonomic groups.
 
-<div class="guide-index__heading" markdown>
+## Interpreting the results
 
-## Find your starting point.
-
-</div>
-
-<div class="guide-index__entries" markdown>
-
-<article class="guide-row" markdown>
-
-<span class="guide-row__number">01</span>
-
-<div markdown>
-
-### Getting started
-
-Install the explorer and try the included example, or use your own images.
-
-[Start exploring →](getting-started.md)
-
-</div>
-</article>
-
-<article class="guide-row" markdown>
-
-<span class="guide-row__number">02</span>
-
-<div markdown>
-
-### Finch tutorial
-
-Explore Darwin's finches with projections, labels, and KMeans clustering.
-
-[Read the tutorial →](tutorials/image-embedding-explorer.md)
-
-</div>
-</article>
-
-<article class="guide-row" markdown>
-
-<span class="guide-row__number">03</span>
-
-<div markdown>
-
-### Data format
-
-Prepare parquet files with embeddings and optional image and taxonomy metadata.
-
-[See the data format →](DATA_FORMAT.md)
-
-</div>
-</article>
-
-<article class="guide-row" markdown>
-
-<span class="guide-row__number">04</span>
-
-<div markdown>
-
-### Backend pipeline
-
-Learn how the explorer prepares, clusters, and projects embeddings.
-
-[Understand the pipeline →](BACKEND_PIPELINE.md)
-
-</div>
-</article>
-
-<article class="guide-row" markdown>
-
-<span class="guide-row__number">05</span>
-
-<div markdown>
-
-### Interpreting results
-
-Understand what projections and clusters can show, and how to make comparisons reproducible.
-
-[Read the guidance →](interpreting-results.md)
-
-</div>
-</article>
-
-</div>
-</section>
-
-<section class="install-band" markdown>
-
-<div markdown>
-
-## Install and run the explorer.
-
-Choose between generating embeddings from images and exploring precomputed
-embeddings. Start with the included example dataset.
-
-[Installation and quick start →](getting-started.md){ .text-link }
-
-</div>
-</section>
+Projections and clusters can suggest patterns, but they do not prove a
+biological relationship. Compare methods and inspect the underlying records;
+see [Interpreting Results](interpreting-results.md) for limitations and
+reproducibility guidance.
