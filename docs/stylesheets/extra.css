@@ -69,6 +69,119 @@ body,
   max-width: 62ch;
 }
 
+.md-typeset a.doi-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: .6em;
+  max-width: 100%;
+  padding: .35em .8em;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background-color: var(--lilac);
+  color: var(--ink);
+  font-size: .7rem;
+  overflow-wrap: anywhere;
+}
+
+.md-typeset a.doi-badge:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.home-hero {
+  margin: 0 0 2.5rem;
+  padding: clamp(1.25rem, 4vw, 2.25rem);
+  border: 1px solid var(--rule);
+  border-radius: 1rem;
+  background-color: var(--lilac);
+}
+
+.md-typeset .home-hero h1 {
+  margin: .25rem 0 .6rem;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  line-height: 1.15;
+}
+
+.md-typeset .home-hero p {
+  color: var(--copy);
+}
+
+.md-typeset .home-hero .home-eyebrow {
+  margin: 0;
+  color: var(--accent);
+  font-size: .65rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.md-typeset a.home-button {
+  display: inline-block;
+  margin: .25rem .75rem .25rem 0;
+  padding: .6em 1em;
+  border: 1px solid var(--accent);
+  border-radius: .4rem;
+  background-color: var(--accent);
+  color: var(--canvas);
+  font-weight: 700;
+}
+
+.md-typeset a.home-button:hover {
+  background-color: transparent;
+  color: var(--accent);
+}
+
+.md-typeset a.home-text-link {
+  display: inline-block;
+  font-weight: 700;
+}
+
+.home-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: .8rem;
+  margin: 1rem 0 2rem;
+}
+
+.home-card {
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--rule);
+  border-radius: .75rem;
+}
+
+.md-typeset .home-card h3 {
+  margin: 0 0 .4rem;
+}
+
+.md-typeset .home-card p {
+  margin: .5rem 0;
+}
+
+.home-card a {
+  font-weight: 700;
+}
+
+.md-typeset figure.home-figure {
+  max-width: 100%;
+  margin: 1.25rem 0;
+}
+
+.home-figure img {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--rule);
+  border-radius: .75rem;
+}
+
+.md-typeset .home-figure figcaption {
+  color: var(--copy);
+}
+
+.doi-badge__label {
+  color: var(--accent);
+  font-weight: 700;
+}
+
 .md-typeset .admonition,
 .md-typeset .footnote {
   font-size: .75rem;
