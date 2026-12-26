@@ -1,0 +1,223 @@
+@import url("https://api.fontshare.com/v2/css?f%5B%5D=satoshi%40400%2C500%2C700&display=swap");
+
+:root {
+  --canvas: #faf9fc;
+  --ink: #10263a;
+  --copy: #344b5a;
+  --rule: #d2ceda;
+  --accent: #59427e;
+  --lilac: #eeeaf5;
+  --display-font: "Satoshi", "Arial", sans-serif;
+  --body-font: "Satoshi", "Arial", sans-serif;
+  --md-text-font: "Satoshi";
+  --md-code-font: "SFMono-Regular";
+}
+
+[data-md-color-scheme="slate"] {
+  --canvas: #111923;
+  --ink: #eef1f7;
+  --copy: #ccd8e2;
+  --rule: #42515e;
+  --accent: #d1bbee;
+  --lilac: #302a3b;
+}
+
+[data-md-color-primary="custom"] {
+  --md-primary-fg-color: var(--ink);
+  --md-primary-bg-color: var(--canvas);
+  --md-typeset-a-color: var(--accent);
+}
+
+[data-md-color-accent="custom"] {
+  --md-accent-fg-color: var(--accent);
+  --md-accent-fg-color--transparent: var(--lilac);
+}
+
+body,
+.md-header,
+.md-main,
+.md-tabs,
+.md-sidebar {
+  background-color: var(--canvas);
+}
+
+.md-header {
+  background-color: var(--lilac);
+  border-bottom: 1px solid var(--rule);
+}
+
+.md-typeset {
+  color: var(--ink);
+  font-family: var(--body-font);
+  line-height: 1.6;
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  color: var(--ink);
+  font-family: var(--display-font);
+  font-weight: 700;
+  letter-spacing: -.02em;
+}
+
+.md-typeset h2 {
+  color: var(--accent);
+}
+
+.md-typeset p {
+  max-width: 62ch;
+}
+
+.md-typeset a.doi-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: .6em;
+  max-width: 100%;
+  padding: .35em .8em;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background-color: var(--lilac);
+  color: var(--ink);
+  font-size: .7rem;
+  overflow-wrap: anywhere;
+}
+
+.md-typeset a.doi-badge:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.home-hero {
+  margin: 0 0 2.5rem;
+  padding: clamp(1.25rem, 4vw, 2.25rem);
+  border: 1px solid var(--rule);
+  border-radius: 1rem;
+  background-color: var(--lilac);
+}
+
+.md-typeset .home-hero h1 {
+  margin: .25rem 0 .6rem;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  line-height: 1.15;
+}
+
+.md-typeset .home-hero p {
+  color: var(--copy);
+}
+
+.md-typeset .home-hero .home-eyebrow {
+  margin: 0;
+  color: var(--accent);
+  font-size: .65rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.md-typeset a.home-button {
+  display: inline-block;
+  margin: .25rem .75rem .25rem 0;
+  padding: .6em 1em;
+  border: 1px solid var(--accent);
+  border-radius: .4rem;
+  background-color: var(--accent);
+  color: var(--canvas);
+  font-weight: 700;
+}
+
+.md-typeset a.home-button:hover {
+  background-color: transparent;
+  color: var(--accent);
+}
+
+.md-typeset a.home-text-link {
+  display: inline-block;
+  font-weight: 700;
+}
+
+.home-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: .8rem;
+  margin: 1rem 0 2rem;
+}
+
+.home-card {
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--rule);
+  border-radius: .75rem;
+}
+
+.md-typeset .home-card h3 {
+  margin: 0 0 .4rem;
+}
+
+.md-typeset .home-card p {
+  margin: .5rem 0;
+}
+
+.home-card a {
+  font-weight: 700;
+}
+
+.md-typeset figure.home-figure {
+  max-width: 100%;
+  margin: 1.25rem 0;
+}
+
+.home-figure img {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--rule);
+  border-radius: .75rem;
+}
+
+.md-typeset .home-figure figcaption {
+  color: var(--copy);
+}
+
+.doi-badge__label {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.md-typeset .admonition,
+.md-typeset .footnote {
+  font-size: .75rem;
+}
+
+.md-typeset .footnote {
+  color: var(--copy);
+}
+
+.md-typeset .admonition.note {
+  background-color: var(--lilac);
+  border-left: 3px solid var(--accent);
+}
+
+.md-typeset .note > .admonition-title::before {
+  background-color: var(--accent);
+  -webkit-mask-image: var(--md-admonition-icon--info);
+  mask-image: var(--md-admonition-icon--info);
+}
+
+.md-typeset table:not([class]) {
+  font-size: .7rem;
+}
+
+.md-typeset table:not([class]) th {
+  background-color: var(--lilac);
+  color: var(--ink);
+}
+
+.md-typeset table code {
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.md-typeset a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}

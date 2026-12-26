@@ -30,6 +30,10 @@ Visual exploration and clustering tool for image embeddings. Users can either br
 
 **Precalculated Embeddings** - Load parquet files (or directories of parquets) with precomputed embeddings, apply dynamic cascading filters, and explore clusters with taxonomy tree navigation. See [Data Format](docs/DATA_FORMAT.md) for the expected schema and [Backend Pipeline](docs/BACKEND_PIPELINE.md) for how embeddings flow through clustering and visualization.
 
+## Documentation
+
+The [Image Embedding Explorer documentation site](https://imageomics.github.io/emb-explorer/) includes a quick start, the Darwin's finches tutorial, guidance on interpreting results, the expected data format, and the backend pipeline. Use the header toggle to switch between light and dark mode. The site deploys from `main` through GitHub Actions. For local preview, install Zensical with `pip install zensical` in a Python 3.11+ environment and run `zensical serve`. Set the repository's Pages source to **GitHub Actions** under **Settings > Pages** for the first deployment.
+
 ## Installation
 
 Requires Python 3.10–3.13. We recommend using [uv](https://github.com/astral-sh/uv) for package management.
